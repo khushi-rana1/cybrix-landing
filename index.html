@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYBRIX | Half human. Half machine. Fully you.</title>
+<meta name="description" content="CYBRIX is a fictional human-augmentation brand. A cyborg-themed landing page demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot" aria-hidden="true"><p id="bootText"></p></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="face">
+ <path class="f" d="M200 30c-82 0-120 62-120 150 0 70 22 128 62 168 14 14 38 24 58 24s44-10 58-24c40-40 62-98 62-168 0-88-38-150-120-150z"/>
+ <path class="s" d="M110 150c20-14 50-16 70-4M290 150c-20-14-50-16-70-4" fill="none"/>
+ <ellipse class="e" cx="145" cy="190" rx="22" ry="12"/><ellipse class="e" cx="255" cy="190" rx="22" ry="12"/>
+ <path class="s" d="M200 200c-8 30-14 52-14 64 0 10 12 12 28 0M150 330c30 18 70 18 100 0" fill="none"/>
+</g></defs></svg>
+
+<header class="top"><a href="#top" class="logo">CYBRIX</a>
+<nav aria-label="Main"><a href="#scan">Upgrades</a><a href="#path">Evolution</a><a href="#join" class="btn sm">Join waitlist</a></nav></header>
+
+<main id="top">
+<section class="hero">
+ <div class="copy">
+  <h1 id="glitch">Half human. Half machine. Fully you.</h1>
+  <p>CYBRIX designs augmentations that feel like part of your body, not something you carry. Drag the slider to see where you end and the upgrade begins.</p>
+  <a href="#join" class="btn">Reserve your upgrade</a>
+ </div>
+ <div class="split" style="--p:50%">
+  <svg viewBox="0 0 400 400" class="layer human" role="img" aria-label="Human face"><use href="#face"/></svg>
+  <svg viewBox="0 0 400 400" class="layer machine" aria-hidden="true"><use href="#face"/>
+   <g fill="none" stroke="#35F0FF" stroke-width="2" stroke-linecap="round"><path d="M200 40v120l40 30h50M200 120h70l30 30M240 260h50l24-24M260 330l-30-30h-30"/><circle cx="290" cy="190" r="4"/><circle cx="314" cy="236" r="4"/><circle cx="230" cy="300" r="4"/></g>
+   <circle class="eye" cx="255" cy="190" r="9"/><rect class="scan" x="0" y="0" width="400" height="3"/>
+  </svg>
+  <div class="handle" aria-hidden="true"></div>
+  <label class="sr" for="rng">Reveal the machine half of the face</label>
+  <input id="rng" type="range" min="5" max="95" value="50">
+ </div>
+</section>
+
+<section id="scan" class="wrap">
+ <h2>Pick a part. See the upgrade.</h2>
+ <div class="scanner">
+  <div class="body">
+   <svg viewBox="0 0 200 400" aria-hidden="true"><g fill="none" stroke="#3a4656" stroke-width="3" stroke-linecap="round"><circle cx="100" cy="46" r="28"/><path d="M100 76v24M60 104h80l10 100M60 104L50 204M80 204l-6 160M120 204l6 160M80 204h40"/></g></svg>
+   <button class="hot" style="top:11%;left:50%" data-k="eyes" aria-label="Eyes">+</button>
+   <button class="hot" style="top:4%;left:68%" data-k="neural" aria-label="Neural link">+</button>
+   <button class="hot" style="top:34%;left:50%" data-k="core" aria-label="Core">+</button>
+   <button class="hot" style="top:42%;left:25%" data-k="arm" aria-label="Arm">+</button>
+   <button class="hot" style="top:75%;left:38%" data-k="legs" aria-label="Legs">+</button>
+  </div>
+  <div class="panel" aria-live="polite"><h3 id="pt"></h3><p id="pd"></p>
+   <dl><div><dt>Boost</dt><dd id="pb"></dd></div><div><dt>Fit time</dt><dd id="pf"></dd></div></dl></div>
+ </div>
+</section>
+
+<section class="wrap stats">
+ <div><b data-n="12400">0</b><span>people on the waitlist</span></div>
+ <div><b data-n="38">0</b><span>upgrade models in testing</span></div>
+ <div><b data-n="99">0</b><span>% comfort score in trials</span></div>
+</section>
+
+<section id="path" class="wrap">
+ <h2>From Human 1.0 to cyborg</h2>
+ <ol class="tl">
+  <li><h3>Human 1.0</h3><p>You, as you are. We start with a full scan and your goals.</p></li>
+  <li><h3>Sensors</h3><p>Wearable and implant-free upgrades that learn how you move.</p></li>
+  <li><h3>Integration</h3><p>Neural and muscular links that respond before you think about it.</p></li>
+  <li><h3>Cyborg</h3><p>Seamless. Maintained. Still entirely you.</p></li>
+ </ol>
+</section>
+
+<section id="join" class="wrap join">
+ <h2>Join the waitlist</h2>
+ <form id="f" novalidate>
+  <label>Name<input id="n" autocomplete="name"><small id="en"></small></label>
+  <label>Email<input id="m" type="email" autocomplete="email"><small id="em"></small></label>
+  <label>First upgrade you want<select id="u"><option>Eyes</option><option>Neural link</option><option>Core</option><option>Arm</option><option>Legs</option></select></label>
+  <button class="btn">Join the waitlist</button>
+ </form>
+ <div id="ok" hidden><pre id="okText"></pre></div>
+</section>
+</main>
+<footer>CYBRIX is a fictional brand made for a design exercise. No data is collected or sent.</footer>
+<script src="script.js"></script>
+</body>
+</html>
