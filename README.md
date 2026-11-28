@@ -13,16 +13,7 @@ A responsive landing page for CYBRIX, a fictional human-augmentation brand. Buil
 - Waitlist form with inline validation and a "system boot" confirmation (front end only, no data is sent)
 - Responsive layout for phone, tablet and desktop
 - Keyboard accessible, visible focus states, and reduced-motion support
-
-## Run locally
-Open `index.html` in a browser.
-
-## Publish with GitHub Pages
-1. Push these files to the root of a repository.
-2. Go to Settings > Pages.
-3. Under Source, choose the `main` branch and the `/ (root)` folder, then save.
-4. The site goes live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
-
+- 
 ## Files
 | File | Purpose |
 |---|---|
